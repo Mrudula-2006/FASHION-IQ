@@ -1,0 +1,680 @@
+.hero {
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 10%;
+    background: linear-gradient(135deg, #f8f5f2, #ffffff);
+    min-height: 90vh;
+}
+
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 65px;
+    font-weight: 700;
+    color: #222;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+
+.hero-content p {
+    font-size: 20px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.hero-image img {
+    width: 500px;
+    max-width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.primary-btn {
+    background: #111;
+    color: white;
+    padding: 16px 40px;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.primary-btn:hover {
+    background: #ff4d6d;
+}
+
+.secondary-btn {
+    background: white;
+    color: #111;
+    padding: 16px 40px;
+    border: 2px solid #111;
+    border-radius: 50px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-left: 15px;
+    transition: .3s;
+}
+
+.secondary-btn:hover {
+    background: #111;
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ================= NAVBAR ================= */
+
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #ffffff;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.navbar {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+/* Logo */
+.logo img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #d4af37;
+}
+
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #222;
+    font-weight: 500;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #ff4d6d;
+}
+
+.login-btn {
+    background: #111;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.login-btn:hover {
+    background: #ff4d6d;
+}
+
+
+
+
+.categories {
+    padding: 80px 10%;
+    background: #f8f8f8;
+    text-align: center;
+}
+
+.categories h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+    color: #111;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: .3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #111;
+    color: white;
+}
+
+.card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #666;
+}
+
+.card:hover p {
+    color: #ddd;
+}
+
+/* ================= TRENDING FASHION ================= */
+
+.trending {
+    padding: 80px 10%;
+    background: #f8f8f8;
+    text-align: center;
+}
+
+.trending h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+    color: #111;
+}
+
+.fashion-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.fashion-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .1);
+    transition: .3s;
+}
+
+.fashion-card:hover {
+    transform: translateY(-10px);
+}
+
+.fashion-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.fashion-card h3 {
+    margin: 20px 0 10px;
+    font-size: 24px;
+}
+
+.fashion-card p {
+    padding: 0 20px;
+    color: #666;
+}
+
+.fashion-card button {
+    margin: 20px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #111;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.fashion-card button:hover {
+    background: #D4AF37;
+    color: #111;
+}
+
+
+
+
+
+
+
+
+
+/* Recommendation Section */
+
+.recommend-section {
+    padding: 80px 10%;
+    background: #fafafa;
+}
+
+.recommend-section h2 {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 50px;
+}
+
+.recommend-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.recommend-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+    transition: .4s;
+}
+
+.recommend-card:hover {
+    transform: translateY(-10px);
+}
+
+.recommend-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.recommend-card h3 {
+    padding: 15px;
+    font-size: 24px;
+}
+
+.recommend-card p {
+    padding: 0 15px 20px;
+    color: #666;
+}
+
+.recommend-card button {
+    margin: 20px 15px;
+    padding: 12px 30px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+
+
+/* ================= AI Recommendation ================= */
+
+.ai-section {
+
+    padding: 80px 10%;
+    background: #111;
+    color: white;
+    text-align: center;
+
+}
+
+.ai-section h2 {
+
+    font-size: 40px;
+    margin-bottom: 15px;
+
+}
+
+.ai-section p {
+
+    color: #ccc;
+    margin-bottom: 40px;
+
+}
+
+.ai-form {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+
+}
+
+.ai-form select {
+
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+
+}
+
+.ai-form button {
+
+    padding: 15px;
+    background: #D4AF37;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .3s;
+
+}
+
+.ai-form button:hover {
+
+    background: white;
+
+}
+
+/* ================= WHY CHOOSE US ================= */
+
+.why {
+
+    padding: 90px 10%;
+    background: #f8f8f8;
+    text-align: center;
+
+}
+
+.why h2 {
+
+    font-size: 40px;
+    margin-bottom: 50px;
+
+}
+
+.why-container {
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+
+}
+
+.why-card {
+
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+    transition: .3s;
+
+}
+
+.why-card:hover {
+
+    transform: translateY(-10px);
+
+}
+
+.icon {
+
+    font-size: 50px;
+    margin-bottom: 20px;
+
+}
+
+.why-card h3 {
+
+    margin-bottom: 15px;
+
+}
+
+.why-card p {
+
+    color: #666;
+    line-height: 1.6;
+
+}
+
+
+/* ================= CUSTOMER REVIEWS ================= */
+
+.reviews {
+    padding: 80px 10%;
+    background: white;
+    text-align: center;
+}
+
+.reviews h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.review-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.review-card {
+    background: #f8f8f8;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .08);
+    transition: .3s;
+}
+
+.review-card:hover {
+    transform: translateY(-10px);
+}
+
+.review-card h3 {
+    color: #D4AF37;
+    margin-bottom: 15px;
+}
+
+.review-card p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.review-card h4 {
+    color: #111;
+}
+
+/*==========================
+   FEATURED COLLECTION
+===========================*/
+
+.featured {
+    padding: 80px 8%;
+    background: #f8f8f8;
+    text-align: center;
+}
+
+.featured h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.featured p {
+    color: #666;
+    margin-bottom: 45px;
+    font-size: 17px;
+}
+
+.featured-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.featured-card {
+    background: #fff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .1);
+    transition: .35s;
+}
+
+.featured-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, .18);
+}
+
+.featured-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+    color: #111;
+}
+
+.card-content p {
+    font-size: 15px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.card-content button {
+    width: 100%;
+    padding: 13px;
+    background: #111;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.card-content button:hover {
+    background: #D4AF37;
+    color: #111;
+}
+
+/* Tablet */
+
+@media(max-width:1100px) {
+
+    .featured-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Mobile */
+
+@media(max-width:768px) {
+
+    .featured {
+        padding: 60px 5%;
+    }
+
+    .featured-container {
+        grid-template-columns: 1fr;
+    }
+
+    .featured h2 {
+        font-size: 30px;
+    }
+
+    .featured-card img {
+        height: 220px;
+    }
+
+}
+
+/* Featured Card */
+
+.featured-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+.featured-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Image */
+
+.featured-card img {
+    width: 100%;
+    height: 300px;
+    /* Same height for every image */
+    object-fit: cover;
+    /* Crop neatly */
+    object-position: top;
+    /* Keep center visible */
+    display: block;
+}
+
+/* Card Content */
+
+.card-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-content h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.card-content button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background: #111;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.card-content button:hover {
+    background: #D4AF37;
+    color: #111;
+}
